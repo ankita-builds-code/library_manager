@@ -1,0 +1,22 @@
+
+===== CAMPUS LIBRARY MANAGER =====
+Alice borrowed: Book: Python 101 by A. Rao (ID 1)
+Could not borrow: Python 101 is already borrowed.
+Bob borrowed: Magazine: Science Today, Issue 48 (ID 2)
+Could not borrow: Bob has reached the borrowing limit.
+Could not return: Bob has not borrowed Python 101.
+Alice returned the book.
+Late fee: Rs 6
+
+===== LATE FEE DETAILS =====
+Book: Python 101 by A. Rao (ID 1) -> Late fee for 3 days: Rs 6
+Magazine: Science Today, Issue 48 (ID 2) -> Late fee for 3 days: Rs 3
+DVD: Planet Earth, Duration 90 minutes (ID 3) -> Late fee for 3 days: Rs 15
+
+===== AVAILABILITY CHECK =====
+Book available: True
+Direct access to private availability is not allowed.
+
+Alice's borrowed items: []
+
+Total items created: 3
